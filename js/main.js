@@ -33,6 +33,28 @@
   }, { threshold: 0.6 });
   $$('[data-count]').forEach(el => cnt.observe(el));
 
+  /* Stories carousel (home) */
+  const voices = $$('.voice'), dots = $('.voices__dots');
+  if (voices.length && dots) {
+    let i = 0, timer;
+    const show = n => {
+      i = (n + voices.length) % voices.length;
+      voices.forEach((v, k) => { v.hidden = k !== i; });
+      $$('button', dots).forEach((d, k) => d.setAttribute('aria-current', k === i));
+    };
+    voices.forEach((_, k) => {
+      const b = document.createElement('button');
+      b.setAttribute('aria-label', 'Story ' + (k + 1));
+      b.addEventListener('click', () => { show(k); stop(); });
+      dots.appendChild(b);
+    });
+    const stop = () => clearInterval(timer);
+    $$('.voices__btn').forEach(b => b.addEventListener('click', () => { show(i + +b.dataset.dir); stop(); }));
+    show(0);
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches) timer = setInterval(() => show(i + 1), 7000);
+    $('.voices').addEventListener('mouseenter', stop);
+  }
+
   /* Directory filter + search (centres page) */
   const list = $('#centre-list');
   let county = 'all';

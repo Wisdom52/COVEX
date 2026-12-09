@@ -7,7 +7,7 @@
 <meta name="description" content="News, stories, photos and events from CoVEx centres in Kilifi, Kisumu and Laikipia.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body data-page="news">
@@ -47,15 +47,13 @@
     </a>
     <button class="nav__toggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
     <nav class="nav" aria-label="Main">
-      <a href="index.html">Home</a>
-      <a href="about.html">About</a>
+      <div class="nav__group"><a href="about.html" aria-haspopup="true">About <svg class="nav__caret" width="10" height="10" viewBox="0 0 10 10"><path d="M2 4l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a><div class="nav__sub"><a href="about.html">About CoVEx</a><a href="about.html#model">The model</a><a href="partners.html">Partners</a></div></div>
       <a href="centres.html">Centres</a>
       <div class="nav__group"><a href="students.html" aria-haspopup="true">Get involved <svg class="nav__caret" width="10" height="10" viewBox="0 0 10 10"><path d="M2 4l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a><div class="nav__sub"><a href="students.html">Students &amp; youth</a><a href="employers.html">Employers &amp; industry</a><a href="educators.html">Educators &amp; VTCs</a></div></div>
-      <a href="partners.html">Partners</a>
       <a href="news.html" class="is-active">News</a>
       <a href="contact.html">Contact</a>
     </nav>
-    <a class="btn btn--orange" href="students.html#enrol">How to enrol</a>
+    <a class="btn btn--orange btn--sm" href="students.html#enrol">How to enrol</a>
   </div>
 </header>
 
@@ -137,7 +135,6 @@
 <section class="section section--sand" id="events">
   <div class="wrap events">
     <div class="reveal">
-      <span class="eyebrow">Events</span>
       <h2>Open days, career fairs and forums</h2>
       <p class="lead">Each centre and county runs its own calendar through the year. Dates are confirmed by the host centre; call ahead or follow partner pages for the latest.</p>
       <a class="btn btn--teal" href="contact.html" style="margin-top:10px">Ask about upcoming dates</a>
@@ -164,7 +161,7 @@
   </div>
   <div class="wrap footer__main">
     <div>
-      <div class="brand brand--footer"><span class="brand__mark">Co<b>V</b>Ex</span><span class="brand__sep" aria-hidden="true"></span><img class="brand__logo" src="assets/img/comundo-logo-white.svg" alt="Comundo"></div>
+      <div class="brand brand--footer"><span class="brand__mark">Co<b>V</b>Ex</span><span class="brand__sep" aria-hidden="true"></span><img class="brand__logo" src="assets/img/comundo-logo.svg" alt="Comundo"></div>
       <p>Centres of Vocational Expertise: a Comundo programme with county governments and local partners in Kenya, 2024 to 2028.</p>
     </div>
     <div>
